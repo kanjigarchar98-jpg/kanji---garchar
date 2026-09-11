@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="gu">
 <head>
     <meta charset="UTF-8">
@@ -26,9 +26,11 @@
         .hero { background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%); color: white; padding: 100px 0; text-align: center; }
         .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
         .adv-logo { font-size: 4rem; color: white; margin-bottom: 20px; }
-        .btn { padding: 15px 35px; border-radius: 50px; text-decoration: none; display: inline-flex; align-items: center; gap: 10px; font-weight: bold; transition: 0.3s; cursor: pointer; border: none; }
+        .btn { padding: 12px 28px; border-radius: 50px; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; font-weight: bold; transition: 0.3s; cursor: pointer; border: none; font-size: 1rem; margin: 5px; }
         .btn-primary { background: #ff6b6b; color: white; }
         .btn-accept { background: #28a745; color: white; font-size: 1.2rem; }
+        .btn-map { background: #ffffff; color: #1e3c72; }
+        .btn-map:hover { background: #eef2f7; }
         
         /* About Us Styles */
         .about-section { background: white; padding: 80px 0; }
@@ -46,6 +48,18 @@
 
         /* News Section */
         .news-box { background: #eef2f7; padding: 25px; border-radius: 15px; border-left: 5px solid #ff6b6b; margin-bottom: 20px; text-align: left; }
+
+        /* Map Section */
+        .map-section { background: #ffffff; padding: 60px 0; }
+        .map-container { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; align-items: center; margin-top: 30px; }
+        .map-card { background: #f8fafc; padding: 30px; border-radius: 15px; border: 1px solid #e2e8f0; text-align: left; }
+        .map-card h3 { color: #1e3c72; margin-bottom: 15px; font-size: 1.4rem; }
+        .map-card p { margin-bottom: 12px; font-size: 1rem; color: #4a5568; }
+        .map-iframe { width: 100%; height: 350px; border: 0; border-radius: 15px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); }
+
+        @media (max-width: 768px) {
+            .map-container { grid-template-columns: 1fr; }
+        }
 
         /* Footer */
         footer { background: #1a2a44; color: white; padding: 60px 0 20px; text-align: center; }
@@ -73,7 +87,8 @@
                 <p style="font-size: 1.5rem; margin-bottom: 30px;">એડવોકેટ | મોરબી</p>
                 <div>
                     <a href="tel:+919099703561" class="btn btn-primary"><i class="fas fa-phone"></i> કોલ કરો</a>
-                    <a href="https://wa.me/919099703561" class="btn" style="background: #25D366; color: white; margin-left: 10px;"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+                    <a href="https://wa.me/919099703561" class="btn" style="background: #25D366; color: white;"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+                    <a href="#locationSection" class="btn btn-map"><i class="fas fa-map-marker-alt"></i> ઓફિસ લોકેશન</a>
                 </div>
             </div>
         </section>
@@ -133,7 +148,7 @@
                     <ul class="service-list">
                         <li>દસ્તાવેજ ટાઇટલ ક્લિયર</li>
                         <li>વારસાઈ પ્રમાણપત્ર / એન્ટ્રી</li>
-                        <li>ખેડૂત ખરાઈ પ્રમાણપત્ર</li>
+                        <li>ખેડૂત kharai પ્રમાણપત્ર</li>
                         <li>હક કમી / હક દાખલ</li>
                         <li>જમીન માપણી અને રેકોર્ડ સુધારણા</li>
                     </ul>
@@ -160,6 +175,30 @@
             </div>
         </section>
 
+        <!-- Office Location Section -->
+        <section class="map-section" id="locationSection">
+            <div class="container">
+                <h2 style="text-align: center; color: #1e3c72; margin-bottom: 10px;">ઓફિસ લોકેશન (Find Us)</h2>
+                <p style="text-align: center; color: #64748b; margin-bottom: 20px;">રૂબરૂ મુલાકાત માટે નીચે આપેલા સરનામે પધારો</p>
+                <div class="map-container">
+                    <div class="map-card">
+                        <h3><i class="fas fa-building" style="color: #ff6b6b;"></i> ગરચર કાનજી લો ફર્મ</h3>
+                        <p><i class="fas fa-map-marker-alt" style="color: #1e3c72; width: 20px;"></i> <strong>સરનામું:</strong> Office No. 3036, 3rd Floor, City Mall, Near Bhakti Nagar Circle, Sanala Road, Morbi</p>
+                        <p><i class="fas fa-phone-alt" style="color: #1e3c72; width: 20px;"></i> <strong>મોબાઇલ:</strong> +91 90997 03561</p>
+                        <p><i class="fas fa-clock" style="color: #1e3c72; width: 20px;"></i> <strong>સમય:</strong> સોમવાર થી શનિવાર (ઓફિસ સમય મુજબ)</p>
+                        <div style="margin-top: 25px;">
+                            <a href="https://www.google.com/maps/search/?api=1&query=City+Mall+Sanala+Road+Morbi" target="_blank" class="btn btn-primary" style="margin: 0;">
+                                <i class="fas fa-directions"></i> ગૂગલ મેપ પર દિશા જાણો
+                            </a>
+                        </div>
+                    </div>
+                    <div>
+                        <iframe class="map-iframe" src="https://maps.google.com/maps?q=City%20Mall,%20Sanala%20Road,%20Morbi&t=&z=16&ie=UTF8&iwloc=&output=embed" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <footer>
             <div class="container">
                 <div class="footer-grid">
@@ -169,12 +208,12 @@
                     </div>
                     <div>
                         <h3>સંપર્ક</h3>
-                        <p><i class="fas fa-map-marker-alt"></i> T-36, ત્રીજો માળ, સિટી મોલ, ભક્તિનગર સર્કલ પાસે, શનાળા રોડ, મોરબી.</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Office No. 3036, 3rd Floor, City Mall, Near Bhakti Nagar Circle, Sanala Road, Morbi</p>
                         <p style="margin-top: 10px;"><i class="fas fa-phone"></i> +91 90997 03561</p>
                     </div>
                     <div>
                         <h3>લોકેશન</h3>
-                        <a href="http://googleusercontent.com/maps.google.com/3" target="_blank" style="color: #ff6b6b; text-decoration: none; font-weight: bold;">
+                        <a href="https://www.google.com/maps/search/?api=1&query=City+Mall+Sanala+Road+Morbi" target="_blank" style="color: #ff6b6b; text-decoration: none; font-weight: bold;">
                             <i class="fas fa-directions"></i> ગૂગલ મેપ પર જુઓ
                         </a>
                     </div>
